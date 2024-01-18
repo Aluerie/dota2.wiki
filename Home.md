@@ -10,7 +10,9 @@ Maybe more coming soon.
 
 ## Makefile struggle
 
-Okay, unfortunately, makefile doesn't really work cross-platform so here are some instuctions if you ever struggle with it again. For some reason *-filters from original Makefile just don't work on my PC and idk/idc enough to solve this (help me anybody if you know the solution pls). So here is the chain of commands to fetch and compile your desired protos. If any package is missing install it from Admin's terminal with `choco install <something>`
+Okay, unfortunately, makefile doesn't really work cross-platform so here are some instuctions if you ever struggle with it again. For some reason *-filters from original Makefile just don't work on my PC and idk/idc enough to solve this (help me anybody if you know the solution pls). 
+
+So here is the chain of commands to fetch and compile your desired protos. If any package is missing install it from Admin's terminal with `choco install <something>`
 
 pb_fetch:
 ```ps1

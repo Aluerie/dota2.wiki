@@ -10,7 +10,7 @@ Maybe more coming soon.
 
 ## Makefile struggle
 
-Okay, unfortunately, makefile doesn't really work cross-platform so here are some instuctions if you ever struggle with it again. For some reason *-filters from original Makefile just don't work on my PC and idk/idc enough to solve this. So here is the chain of commands to fetch and compile your desired protos. If any package is missing install it from Admin's terminal with `choco install <something>`
+Okay, unfortunately, makefile doesn't really work cross-platform so here are some instuctions if you ever struggle with it again. For some reason *-filters from original Makefile just don't work on my PC and idk/idc enough to solve this (help me anybody if you know the solution pls). So here is the chain of commands to fetch and compile your desired protos. If any package is missing install it from Admin's terminal with `choco install <something>`
 
 pb_fetch:
 ```ps1
@@ -23,7 +23,7 @@ sed -i 's/cc_generic_services/py_generic_services/' protobufs/dota_gcmessages_cl
 
 For compile grab protoc3 exe from https://github.com/protocolbuffers/protobuf/releases/tag/v3.20.1 and put it into root folder
 
-pb_coompile:
+pb_compile:
 ```ps1
 ./protoc.exe --python_out ./dota2/protobufs/ --proto_path=./protobufs "./protobufs/dota_gcmessages_client_watch.proto";
 sed -i '/^import sys/! s/^import /import dota2.protobufs./' dota2/protobufs/dota_gcmessages_client_watch_pb2.py
